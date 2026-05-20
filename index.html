@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Inicial</title>
+
+  <style>
+
+    body{
+      margin:0;
+      padding:0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #dff6ff, #ffffff);
+      text-align:center;
+    }
+
+    h1{
+      margin-top:30px;
+      color:#0b3d91;
+      font-size:42px;
+    }
+
+    p{
+      color:#333;
+      font-size:20px;
+    }
+
+    .container{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-wrap:wrap;
+      gap:35px;
+      margin-top:50px;
+      padding-bottom:40px;
+    }
+
+    .card{
+      width:280px;
+      background:white;
+      border-radius:25px;
+      padding:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.2);
+      transition:0.3s;
+      border:5px solid #0b3d91;
+    }
+
+    .card:hover{
+      transform:scale(1.05);
+    }
+
+    .card img{
+      width:180px;
+      height:180px;
+      object-fit:cover;
+      border-radius:20px;
+      border:5px solid #4caf50;
+      background:#f5f5f5;
+    }
+
+    .botao{
+      display:inline-block;
+      margin-top:20px;
+      padding:15px 25px;
+      background:#0b3d91;
+      color:white;
+      text-decoration:none;
+      border-radius:15px;
+      font-size:22px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .botao:hover{
+      background:#124db8;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <h1>Jogos Educativos</h1>
+
+  <p>Escolha um jogo para aprender com os pictogramas!</p>
+
+  <div class="container">
+
+    <!-- BOTÃO 1 -->
+    <div class="card">
+
+      <img src="img (4).png" alt="Pictograma">
+
+      <br>
+
+      <a class="botao"
+         href="jogo1.html"
+         onclick="falar('Jogo de comunicação alternativa')">
+
+         Jogo 1
+
+      </a>
+
+    </div>
+
+    <!-- BOTÃO 2 -->
+    <div class="card">
+
+      <img src="img (12).png" alt="Pictograma">
+
+      <br>
+
+      <a class="botao"
+         href="jogo2.html"
+         onclick="falar('Jogo de arrastar imagens')">
+
+         Jogo 2
+
+      </a>
+
+    </div>
+
+    <!-- BOTÃO 3 -->
+    <div class="card">
+
+      <img src="img (24).png" alt="Pictograma">
+
+      <br>
+
+      <a class="botao"
+         href="jogo3.html"
+         onclick="falar('Jogo da forca')">
+
+         Jogo 3
+
+      </a>
+
+    </div>
+
+  </div>
+
+<script>
+
+function falar(texto){
+
+  let voz =
+  new SpeechSynthesisUtterance(texto);
+
+  voz.lang = "pt-BR";
+
+  speechSynthesis.speak(voz);
+
+}
+
+</script>
+
+</body>
+</html>
